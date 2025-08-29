@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../HelloWorld"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Projects"
+	}
+}
